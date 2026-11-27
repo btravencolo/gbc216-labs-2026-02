@@ -23,8 +23,9 @@ Apresentar uma solução de alto nível em PDI que utiliza os conceitos apresent
 - Leitura de placas de trânsito 
 - Detecção de Câncer de Mama
 - Aplicações Forense
-- Funcionamento do QR code
-- Análise da nervura das folhas de plantas/árvores para identificação das espécies. Grupo 03.
+- Funcionamento do QR code e código de barras - *Grupo 01*
+- Análise da nervura das folhas de plantas/árvores para identificação das espécies -  *Grupo 03*.
+- Detecção de número de camiseta de jogador - *Grupo 10*
 - Ideias!?
 
 ## Instruções
@@ -34,3 +35,4 @@ Busquem por soluções que envolvam o processamento da imagem com as técnicas q
 
 ## Apresentação
 Na última aula todos os grupos apresentarão as soluções que encontraram para os demais colegas
+;
